@@ -12,7 +12,7 @@ Em vez de só listar gastos, o Fluxo mostra o **disponível para gastar** — o 
 já descontado o que foi separado para objetivos e as contas que ainda vencem no mês — e quanto
 isso representa por dia.
 
-> 🔗 **Demonstração no navegador:** [ENDERECO-DA-DEMONSTRACAO](ENDERECO-DA-DEMONSTRACAO)
+> 🔗 **Demonstração no navegador:** [luizferreira5750-lab.github.io/fluxo-financas-pessoais-demo](https://luizferreira5750-lab.github.io/fluxo-financas-pessoais-demo/)
 >
 > A demonstração usa uma pessoa e dados **fictícios**, não exige cadastro e não grava nada no
 > seu navegador.
